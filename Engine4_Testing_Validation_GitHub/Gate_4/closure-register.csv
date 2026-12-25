@@ -1,0 +1,9 @@
+Item,Required action,Current status,Closure evidence
+TC-03 / BUG-05,Fix reporter activity status and rerun rescue submission,OPEN / FAIL,Before/after logs and passing retest
+TC-14,Decide scope; implement/test or document approved exclusion,NOT RUN,Approved scope decision or API test output
+BND-10,Execute lower-bound matchmaker clamp test,NOT RUN,"Input, expected/actual score and output"
+TC-01 to TC-13,Run final regression suite,PENDING,Dated regression log
+BYP-01 to BYP-09,Repeat bypass checks on release candidate,PENDING,Raw request/response logs
+KPI-01 to KPI-08,Repeat all KPI measurements,PENDING,Dated timings and environment
+Role walkthroughs,Verify all six user roles,PENDING,Six role walkthrough captures
+Approval,Obtain signed assessment and mentor approval,PENDING,Signed gate sheet

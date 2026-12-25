@@ -1,0 +1,17 @@
+Test ID,Test area,Recorded status,Notes
+TC-01,Registration,PASS,As recorded in Gate 3 report
+TC-02,Login/JWT,PASS,As recorded in Gate 3 report
+TC-03,Rescue submission / reporter activity,FAIL,BUG-05: reporter remains Inactive
+TC-04,Animal creation / eligibility,PASS,As recorded in Gate 3 report
+TC-05,Animal search/filter,PASS,As recorded in Gate 3 report
+TC-06,Rescue priority score,PASS,Gate 3 paper trace / report
+TC-07,Adopter matching score,PASS,Gate 3 paper trace / report
+TC-08,Veterinary directory,PASS,As recorded in Gate 3 report
+TC-09,Medical record linkage,PASS,As recorded in Gate 3 report
+TC-10,Adoption approval / animal lock,PASS,As recorded in Gate 3 report
+TC-11,Donation privacy,PASS,As recorded in Gate 3 report
+TC-12,Expense / ledger solvency,PASS,As recorded in Gate 3 report
+TC-13,Admin analytics,PASS,As recorded in Gate 3 report
+TC-14,Education API,NOT RUN,No /api/education route found; scope decision required
+BND-10,Matchmaker lower score clamp,NOT RUN,Execute and record actual result
+BYP-01–09,Authentication/RBAC/domain/ledger/model bypass,PASS,9/9 refused in recorded Gate 3 evidence
